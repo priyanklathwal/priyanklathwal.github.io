@@ -44,6 +44,13 @@ display:flex;align-items:center;gap:10px}
 .lead-side img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:saturate(.9)}
 .lead-side figcaption{margin-top:8px}
 
+/* learn more */
+.learn{margin-top:34px}
+.learn h2{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2;margin:0 0 10px}
+.learn nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--sans);font-size:14px;font-weight:600}
+.learn a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:2px;text-underline-offset:5px}
+.learn a:hover{color:var(--maroon);text-decoration-color:var(--maroon)}
+
 /* column grids with hairlines */
 .cols{display:grid;gap:0}
 .cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
