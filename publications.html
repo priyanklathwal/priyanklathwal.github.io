@@ -12,22 +12,33 @@
 <meta property="og:url" content="https://priyanklathwal.github.io/publications.html">
 <meta property="og:image" content="https://priyanklathwal.github.io/assets/portrait.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFAF8;font-family:'Newsreader',Georgia,serif;color:#1A1F2A}
+h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:500}
+.topbar{height:4px;background:#91302F}
+.site-head{max-width:1080px;margin:0 auto;padding:20px 32px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+.site-name{font-family:'Newsreader',Georgia,serif;font-size:22px;font-weight:600;color:#1A1F2A !important;text-decoration:none !important}
+.site-nav{display:flex;flex-wrap:wrap;gap:26px;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:500}
+.site-nav a{color:#1A1F2A;text-decoration:none}.site-nav a:hover,.site-nav a.on{color:#91302F}
+.site-foot{max-width:1080px;margin:0 auto;padding:20px 32px 40px;border-top:1px solid #E2DED7;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-family:Inter,system-ui,sans-serif;font-size:12px;color:#5C6675}
+</style>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
 <style>
 body{margin:0;background:#FAFAF8}
 a{color:#2F4A68;text-decoration:none}a:hover{color:#91302F}
 </style>
 <style>img{max-width:100%} *{box-sizing:border-box}</style>
 <style>
-.chip{font:inherit;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:500;min-height:36px;padding:6px 14px;border-radius:980px;border:1px solid #CCDBE3;background:#FAFAF8;color:#1A1F2A;cursor:pointer}
+.chip{font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:500;min-height:36px;padding:6px 14px;border-radius:980px;border:1px solid #CCDBE3;background:#FAFAF8;color:#1A1F2A;cursor:pointer}
 .chip.on{background:#2F4A68;border-color:#2F4A68;color:#FFFFFF}
 .pub{padding:28px 0;border-top:1px solid #E3E6EB;display:flex;flex-direction:column;gap:10px}
 .pub[hidden]{display:none}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .venue{font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.06em;font-weight:600;color:#91302F}
 .tag{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:500;color:#2F3540;background:#E5EDF1;padding:2px 10px;border-radius:980px}
-.pub h2{margin:0;font-size:22px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.pub h2{margin:0;font-size:22px;font-weight:500;letter-spacing:-.015em;line-height:1.25}
 .pub h2 a{color:#1A1F2A}
 .authors{font-size:15px;color:#2F3540}
 .summary{margin:0;font-size:16px;color:#5C6675}
@@ -39,21 +50,12 @@ a{color:#2F4A68;text-decoration:none}a:hover{color:#91302F}
 </head>
 <body>
 <div style="font-family: 'Newsreader', Georgia, serif; color: #1A1F2A; background: #FAFAF8; line-height: 1.5">
-<div style="height: 5px; background: #91302F"></div>
-<header style="border-bottom: 1px solid #E3E6EB">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
-<a href="index.html" style="color: #1A1F2A; font-family: 'Newsreader', Georgia, serif; font-weight: 700; font-size: 18px">Priyank Lathwal</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 13px">
-<a href="index.html" style="color: #2F3540">Home</a>
-<a href="publications.html" style="color: #1A1F2A; font-weight: 600">Publications</a>
-<a href="about.html" style="color: #2F3540">About</a>
-</nav>
-</div>
-</header>
-<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px 64px; display: flex; flex-wrap: wrap; gap: 48px 96px">
+<div class="topbar"></div>
+<header class="site-head"><a class="site-name" href="index.html">Priyank Lathwal</a><nav class="site-nav" aria-label="Main"><a href="about.html">About</a><a href="index.html#research">Research</a><a href="index.html#practice">Practice</a><a href="publications.html" class="on" aria-current="page">Publications</a></nav></header>
+<div style="max-width: 1080px; margin: 0 auto; padding: 72px 32px 64px; display: flex; flex-wrap: wrap; gap: 48px 96px">
 <aside style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h1 style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05">Publications</h1>
+<h1 style="margin: 0; font-size: 48px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.05">Publications</h1>
 <p style="margin: 0; font-size: 17px; color: #4A5560">Research, working papers and talks. Filter by area or type.</p>
 </div>
 <label class="label" style="display: flex; flex-direction: column; gap: 8px">Search
@@ -103,10 +105,7 @@ a{color:#2F4A68;text-decoration:none}a:hover{color:#91302F}
 <div style="border-top: 1px solid #E3E6EB"></div>
 </main>
 </div>
-<footer style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 48px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 12px; color: #5C6675">
-<span>Views expressed here are my own and do not represent those of the World Bank Group.</span>
-<span>© 2026 Priyank Lathwal</span>
-</footer>
+<footer class="site-foot"><span>Views are my own and do not represent the World Bank Group.</span><span>© 2026 Priyank Lathwal</span></footer>
 </div>
 <script>
 (function(){var st={topic:'All',type:'All',q:''};var arts=[].slice.call(document.querySelectorAll('.pub'));

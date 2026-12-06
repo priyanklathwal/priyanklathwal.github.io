@@ -12,8 +12,19 @@
 <meta property="og:url" content="https://priyanklathwal.github.io/about.html">
 <meta property="og:image" content="https://priyanklathwal.github.io/assets/portrait.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFAF8;font-family:'Newsreader',Georgia,serif;color:#1A1F2A}
+h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:500}
+.topbar{height:4px;background:#91302F}
+.site-head{max-width:1080px;margin:0 auto;padding:20px 32px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+.site-name{font-family:'Newsreader',Georgia,serif;font-size:22px;font-weight:600;color:#1A1F2A !important;text-decoration:none !important}
+.site-nav{display:flex;flex-wrap:wrap;gap:26px;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:500}
+.site-nav a{color:#1A1F2A;text-decoration:none}.site-nav a:hover,.site-nav a.on{color:#91302F}
+.site-foot{max-width:1080px;margin:0 auto;padding:20px 32px 40px;border-top:1px solid #E2DED7;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-family:Inter,system-ui,sans-serif;font-size:12px;color:#5C6675}
+</style>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
 <style>
 body{margin:0;background:#FAFAF8}
 a{color:#1A1F2A;text-decoration:underline;text-decoration-color:#CCDBE3;text-underline-offset:3px}a:hover{color:#91302F;text-decoration-color:#91302F}
@@ -23,17 +34,11 @@ a{color:#1A1F2A;text-decoration:underline;text-decoration-color:#CCDBE3;text-und
 </head>
 <body>
 <div style="font-family: 'Newsreader', Georgia, serif; color: #1A1F2A; background: #FAFAF8; line-height: 1.6">
-<div style=\"height: 5px; background: #91302F\"></div>
-<div style="max-width: 1040px; margin: 0 auto; padding: 0 32px">
+<div class="topbar"></div>
+<header class="site-head"><a class="site-name" href="index.html">Priyank Lathwal</a><nav class="site-nav" aria-label="Main"><a href="about.html" class="on" aria-current="page">About</a><a href="index.html#research">Research</a><a href="index.html#practice">Practice</a><a href="publications.html">Publications</a></nav></header>
+<div style="max-width: 1080px; margin: 0 auto; padding: 0 32px">
 
-<header style="padding: 28px 0; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #E3E6EB">
-<a href="index.html" style="font-weight: 600; font-size: 20px; text-decoration: none">Priyank Lathwal</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px">
-<a href="index.html" style="text-decoration: none">Research</a>
-<a href="publications.html" style="text-decoration: none">Publications</a>
-<a href="about.html" style="text-decoration: none; font-weight: 600; color: #2F4A68">About</a>
-</nav>
-</header>
+
 
 <section style="padding: 72px 0 56px; display: flex; flex-wrap: wrap; gap: 40px 64px">
 <img src="assets/portrait-illustrated.jpg" alt="Priyank Lathwal" style="flex: 0 0 280px; width: 280px; height: 350px; object-fit: cover; border-radius: 6px">
@@ -62,12 +67,10 @@ a{color:#1A1F2A;text-decoration:underline;text-decoration-color:#CCDBE3;text-und
 </section>
 
 
-<footer style="padding: 24px 0 48px; border-top: 1px solid #E3E6EB; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 13px; color: #5C6675">
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="index.html">Research</a><a href="publications.html">Publications</a><a href="about.html">About</a></div>
-<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px">Views are my own, not the World Bank Group's. © 2026</span>
-</footer>
+
 
 </div>
+<footer class="site-foot"><span>Views are my own and do not represent the World Bank Group.</span><span>© 2026 Priyank Lathwal</span></footer>
 </div>
 
 </body>
