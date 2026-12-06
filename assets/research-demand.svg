@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Rows of data center server racks">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2B3C"/><stop offset="1" stop-color="#3A4A5E"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3A4E"/><stop offset="1" stop-color="#121B27"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#s)"/>
+<polygon points="0,400 640,400 380,210 260,210" fill="url(#f)"/>
+<g fill="#0F1722" stroke="#4E6077" stroke-width="1">
+<polygon points="0,40 230,150 230,262 0,400"/>
+<polygon points="640,40 410,150 410,262 640,400"/>
+</g>
+<g stroke="#4E6077" stroke-width="1" opacity=".8">
+<line x1="46" y1="62" x2="46" y2="372"/><line x1="92" y1="84" x2="92" y2="344"/><line x1="138" y1="106" x2="138" y2="316"/><line x1="184" y1="128" x2="184" y2="289"/>
+<line x1="594" y1="62" x2="594" y2="372"/><line x1="548" y1="84" x2="548" y2="344"/><line x1="502" y1="106" x2="502" y2="316"/><line x1="456" y1="128" x2="456" y2="289"/>
+</g>
+<g fill="#E8C3C9">
+<circle cx="24" cy="120" r="2.4"/><circle cx="24" cy="160" r="2.4"/><circle cx="24" cy="240" r="2.4"/><circle cx="68" cy="140" r="2.2"/><circle cx="68" cy="210" r="2.2"/><circle cx="114" cy="170" r="2"/><circle cx="114" cy="230" r="2"/><circle cx="160" cy="180" r="1.8"/><circle cx="206" cy="200" r="1.6"/>
+<circle cx="616" cy="130" r="2.4"/><circle cx="616" cy="250" r="2.4"/><circle cx="572" cy="150" r="2.2"/><circle cx="572" cy="220" r="2.2"/><circle cx="526" cy="175" r="2"/><circle cx="480" cy="190" r="1.8"/><circle cx="434" cy="205" r="1.6"/>
+</g>
+<g fill="#A51C30">
+<circle cx="24" cy="200" r="2.6"/><circle cx="68" cy="250" r="2.3"/><circle cx="160" cy="230" r="1.9"/><circle cx="616" cy="190" r="2.6"/><circle cx="526" cy="250" r="2"/><circle cx="434" cy="240" r="1.7"/>
+</g>
+<rect x="262" y="150" width="116" height="60" fill="#F6E9EA" opacity=".12"/>
+<path d="M330 92 L300 150 L322 150 L306 196 L346 132 L324 132 L340 92 Z" fill="#A51C30" stroke="#F6E9EA" stroke-width="2" stroke-linejoin="round"/>
+</svg>

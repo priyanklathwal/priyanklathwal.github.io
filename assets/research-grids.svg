@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="High-voltage transmission towers at dusk">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F3E52"/><stop offset=".55" stop-color="#B85A5E"/><stop offset="1" stop-color="#F0C9A8"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#s)"/>
+<circle cx="470" cy="300" r="46" fill="#F7DCC0" opacity=".85"/>
+<path d="M0 330 Q160 300 320 322 T640 310 V400 H0Z" fill="#1E2B3C"/>
+<g fill="none" stroke="#141E2B" stroke-width="3" stroke-linejoin="round">
+<path d="M120 400 L170 60 L220 400 M140 260 L200 260 M150 190 L190 190 M158 130 L182 130 M130 330 L210 330 M140 260 L190 190 M200 260 L150 190 M150 190 L182 130 M190 190 L158 130 M130 330 L200 260 M210 330 L140 260"/>
+<path d="M95 130 H245 M110 190 H230" stroke-width="3.5"/>
+</g>
+<g fill="none" stroke="#141E2B" stroke-width="2.2" stroke-linejoin="round">
+<path d="M400 330 L425 160 L450 330 M410 270 L440 270 M416 215 L434 215 M410 270 L434 215 M440 270 L416 215"/>
+<path d="M385 190 H465 M395 225 H455"/>
+<path d="M560 318 L572 230 L584 318 M552 250 H592"/>
+</g>
+<g fill="none" stroke="#141E2B" stroke-width="1.4" opacity=".9">
+<path d="M0 150 Q48 175 95 130"/><path d="M245 130 Q320 175 385 190"/><path d="M465 190 Q510 215 552 250"/><path d="M592 250 Q616 262 640 266"/>
+<path d="M0 205 Q55 225 110 190"/><path d="M230 190 Q312 228 395 225"/><path d="M455 225 Q505 248 552 250"/>
+</g>
+</svg>
