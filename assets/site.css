@@ -67,6 +67,13 @@ a.ul:hover{color:var(--maroon);text-decoration-color:var(--maroon)}
 .connect a:hover{color:var(--maroon)}
 @media (max-width:700px){.contact{grid-template-columns:1fr}.contact-photo{max-width:240px;order:-1}}
 
+.school{display:block;color:var(--ink)}
+.school .badge{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:52px;padding:0 8px;margin-bottom:14px;background:var(--maroon);color:#fff;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.04em}
+.school .kick{display:block;margin-bottom:2px}
+.school h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.22;margin:4px 0 6px}
+.school p{margin:0;font-size:16px;line-height:1.45;color:#3A3F48}
+a.school:hover h3{color:var(--maroon)}
+
 /* column grids with hairlines */
 .cols{display:grid;gap:0}
 .cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
