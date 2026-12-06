@@ -54,6 +54,19 @@ display:flex;align-items:center;gap:10px}
 a.ul{text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1px;text-underline-offset:4px}
 a.ul:hover{color:var(--maroon);text-decoration-color:var(--maroon)}
 
+/* contact */
+.ruled{display:flex;align-items:center;gap:22px;font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.6vw,40px);letter-spacing:-.01em;margin:44px 0 28px;color:var(--ink)}
+.ruled::before,.ruled::after{content:"";flex:1;height:1px;background:var(--ink)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:8px 0 24px}
+.contact-text h2{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 14px}
+.contact-text p{font-size:18px;line-height:1.6;color:#3A3F48;margin:0 0 14px}
+.contact-photo{width:100%;max-width:360px;aspect-ratio:1/1;height:auto;object-fit:cover;border-radius:50%;justify-self:center;border:4px solid #fff;box-shadow:0 0 0 1px var(--rule)}
+.connect{display:flex;justify-content:center;gap:28px;font-family:var(--sans);font-size:14px;font-weight:600}
+.connect a{display:inline-flex;align-items:center;gap:8px;color:var(--ink)}
+.connect a svg{color:var(--maroon)}
+.connect a:hover{color:var(--maroon)}
+@media (max-width:700px){.contact{grid-template-columns:1fr}.contact-photo{max-width:240px;order:-1}}
+
 /* column grids with hairlines */
 .cols{display:grid;gap:0}
 .cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
