@@ -74,6 +74,19 @@ a.ul:hover{color:var(--maroon);text-decoration-color:var(--maroon)}
 .school p{margin:0;font-size:16px;line-height:1.45;color:#3A3F48}
 a.school:hover h3{color:var(--maroon)}
 
+.edu-list{list-style:none;margin:0;padding:0}
+.edu-list li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:22px;align-items:start;padding:18px 0;border-top:1px solid var(--rule)}
+.edu-list li:first-child{border-top:0;padding-top:4px}
+.edu-list h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.25;margin:2px 0 4px}
+.edu-list p{margin:0;font-size:17px;line-height:1.45;color:#3A3F48}
+.edu-list .yrs{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted);padding-top:6px;white-space:nowrap}
+.logo{display:block;width:56px;height:56px}
+.logo img{width:56px;height:56px;object-fit:contain;display:block}
+.logo .badge{display:none;width:56px;height:56px;align-items:center;justify-content:center;background:var(--maroon);color:#fff;font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.03em}
+.logo.nologo img{display:none}
+.logo.nologo .badge{display:flex}
+@media (max-width:560px){.edu-list li{grid-template-columns:44px minmax(0,1fr);gap:14px}.edu-list .yrs{grid-column:2;padding-top:0}.logo,.logo img,.logo .badge{width:44px;height:44px}}
+
 /* column grids with hairlines */
 .cols{display:grid;gap:0}
 .cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
