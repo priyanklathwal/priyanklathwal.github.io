@@ -12,7 +12,7 @@ img{max-width:100%;display:block}
 /* masthead */
 .mast{text-align:center;padding:30px 0 0}
 .mast .kicker{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.mast .name{display:inline-block;margin:8px 0 18px;font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,52px);
+.mast .name{display:inline-block;margin:8px 0 6px;font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,52px);
 line-height:1;letter-spacing:-.015em;color:var(--ink)}
 .mast .name:hover{color:var(--ink)}
 .nav{border-top:1px solid var(--ink);border-bottom:3px double var(--ink);display:flex;justify-content:center;flex-wrap:wrap;
@@ -20,6 +20,8 @@ gap:6px 34px;padding:11px 0;font-family:var(--sans);font-size:13px;font-weight:5
 .nav a{color:var(--ink)}
 .nav a.on{color:var(--maroon)}
 .nav a:hover{color:var(--maroon)}
+
+.mast-sub{font-family:var(--sans);font-size:14px;color:var(--muted);margin:0 0 18px}
 
 /* section labels */
 .label{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);
@@ -34,6 +36,7 @@ display:flex;align-items:center;gap:10px}
 /* lead */
 .lead{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:start;gap:0;padding:36px 0 32px;border-bottom:1px solid var(--rule)}
 .lead-main{padding-right:44px;min-height:100%;border-right:1px solid var(--rule)}
+.lead-label{margin-bottom:4px}
 .lead h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.4vw,64px);line-height:1.04;letter-spacing:-.02em;margin:6px 0 18px}
 .lead .dek{font-size:21px;line-height:1.5;color:#2B2F37;margin:0 0 26px;max-width:620px}
 .creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
