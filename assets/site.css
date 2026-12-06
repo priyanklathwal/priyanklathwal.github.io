@@ -111,13 +111,14 @@ a.school:hover h3{color:var(--maroon)}
 .sec-method{max-width:780px;margin:0 0 28px;font-size:14px}
 .sec-method b{color:var(--ink);font-weight:600}
 
-.rcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.rcard{display:block;color:var(--ink)}
-.rcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;margin-bottom:14px;transition:opacity .2s}
-.rcard h3{font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.2;margin:4px 0 8px}
-.rcard p{margin:0;font-size:16px;line-height:1.5;color:#3A3F48}
+.rcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.rcard{display:block;color:var(--ink);border-top:3px solid var(--maroon);padding-top:12px}
+.rcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;margin:0 0 14px;transition:opacity .2s}
+.rcard .kick{font-size:12px;letter-spacing:.1em;margin-bottom:6px}
+.rcard h3{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.18;letter-spacing:-.005em;margin:0 0 8px}
+.rcard p{margin:0;font-size:16px;line-height:1.5;color:#4A4F58}
 .rcard:hover h3{color:var(--maroon)}
-.rcard:hover img{opacity:.88}
+.rcard:hover img{opacity:.9}
 @media (max-width:860px){.rcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.rcards{grid-template-columns:1fr}}
 
